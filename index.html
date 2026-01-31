@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Inteligente de Bitcoin</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="icon" type="image/png" href="bitcoin.png">
+</head>
+
+<body>
+  <!-- Fundo de partículas -->
+   <button onclick="logout()" style="float:right;margin-bottom:10px;">Sair</button>
+  <div id="tsparticles"></div>
+
+  <div class="container">
+    <h1>₿ Monitoramento Bitcoin</h1>
+
+    <div class="card">
+      <h2>Preço Atual</h2>
+      <p id="price">Carregando...</p>
+      <p id="change"></p>
+    </div>
+
+    <div class="card">
+      <h2>Sinal do Sistema</h2>
+      <p id="signal">Analisando...</p>
+    </div>
+
+    <div class="card">
+      <h2>Alerta de Preço</h2>
+      <input type="number" id="alertPrice" placeholder="Digite o preço alvo em USD" />
+      <button onclick="setAlert()">Ativar Alerta</button>
+      <p id="alertStatus"></p>
+    </div>
+
+    <div class="card">
+      <h2>Gráfico (Últimas Horas)</h2>
+      <canvas id="btcChart"></canvas>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+  <script src="particles.js"></script>
+  <script src="script.js"></script>
+  <div class="watermark">Feito por Rafael Azize</div>
+</body>
+</html>
